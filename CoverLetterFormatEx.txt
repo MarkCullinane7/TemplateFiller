@@ -1,0 +1,21 @@
+{User_Name}
+{User_Address}
+{User_City_State_Zip}
+{User_Phone}
+{User_Email}
+
+{Date}
+
+{Job_Position}
+{Company}
+{Company_Address}
+
+To {Recipient},
+
+My name is {User_Name}, and I am writing to express my interest in the {Job_Position} position at {Company}. I recently graduated from the {User_University} with a {User_Degree} in {User_Graduation}, where I developed a strong foundation in {User_Education_Specifics1}.
+{User_Education_Specifics2}
+I am particularly interested in this role {Company_Specific_Message}.
+Thank you for your time and consideration. I would welcome the opportunity to discuss how my background and skills align with your team’s needs.
+
+Sincerely,
+{User_Name}

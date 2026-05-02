@@ -1,0 +1,15 @@
+User_Name,Daniel Reyes
+User_Address,123 Sesame Street
+User_City_State_Zip,New York, NY 10128
+User_Phone,(123)456-7890
+User_Email,danreyes@gmail.com
+Job_Position,Data Scientist
+Company,Orion Data Systems
+Company_Address,1287 Meridian Tech Parkway
+Recipient,the Hiring Manager
+User_University,University of Central Florida
+User_Degree,Bachelor’s degree in Data Science
+User_Graduation,May 2025
+User_Education_Specifics1,data analysis, statistical modeling, and software development
+User_Education_Specifics2,During my academic career, I worked extensively with Python, using libraries such as pandas, NumPy, and scikit-learn to clean, analyze, and model data. In one project, I built a predictive model to forecast energy consumption patterns using historical datasets, which improved accuracy over baseline methods. I also have experience working in Linux environments and writing efficient, maintainable code for data-driven applications.
+Company_Specific_Message,because of your company’s work in energy markets and data-driven decision-making. The opportunity to apply analytical techniques to real-world energy data and contribute to meaningful insights is especially compelling to me.
